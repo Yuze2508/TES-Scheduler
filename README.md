@@ -1,5 +1,8 @@
 # TES 调度器 (Time and Event Scheduler) 中文+英文双语文档（Chinese-English bilingual version）
 
+## TES的升级版本TE_Sch大家也可以去了解一下：https://github.com/Yuze2508/MCU-Scheduler-for-Time-triggered-and-Event-driven-Tasks
+## The link above is for the upgraded version of "TES", "TE_Sch". If you are interested, you can click on it to learn more.
+
 # TES – 时间与事件调度器
 
 **TES** 是一款专为资源受限单片机（如 8051、STC、AVR、ARM Cortex‑M0）设计的轻量级协作式调度器。它融合了**时间触发**（周期性任务）与**事件触发**（单次响应任务）两种模型，采用**交替公平调度**策略，并提供简单的任务间通信机制。
